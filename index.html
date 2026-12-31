@@ -24,6 +24,7 @@ h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.02;margin:.15em 0}
 .panel p{color:#e7f2e9}.panel strong{font-size:1.25rem}
 section{margin-top:54px}h2{font-size:1.9rem;margin:0 0 18px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.services{grid-template-columns:repeat(2,1fr)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
 .card h3{margin:.1em 0 .4em}.card p,.card li{color:var(--muted)}
 .service-photo{width:100%;height:190px;object-fit:cover;border-radius:14px;display:block;margin-bottom:18px}
@@ -33,7 +34,7 @@ section{margin-top:54px}h2{font-size:1.9rem;margin:0 0 18px}
 .date{font-weight:800;color:var(--green)}
 .note{background:#eef6e9;border:1px solid #cfe3c2;border-radius:20px;padding:22px}
 footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:4px}.panel{min-height:260px}}
+@media(max-width:760px){.hero,.grid,.services{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:4px}.panel{min-height:260px}}
 </style>
 </head>
 <body>
@@ -50,13 +51,13 @@ footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:v
 <aside class="panel"><img class="profile-photo" src="assets/profile.webp" alt="Md Tareq Rahman"><div class="panel-copy"><strong>Md Tareq Rahman</strong><p>SEO Expert (remote) at Net5 Academy and a BSc in CSE student, 4th semester, at ISTT.</p></div></aside>
 </header>
 
-<section><video class="intro-video" src="assets/intro.mp4" poster="assets/profile.webp" autoplay muted loop playsinline controls aria-label="Md Tareq Rahman portfolio introduction"></video></section>
+<section><video class="intro-video" src="assets/intro.mp4" poster="assets/seo.webp" preload="metadata" playsinline controls aria-label="Md Tareq Rahman portfolio introduction"></video></section>
 
-<section><h2>What I do</h2><div class="grid">
+<section><h2>What I do</h2><div class="grid services">
 <article class="card"><img class="service-photo" src="assets/seo.webp" alt="SEO analytics and link building"><h3>SEO</h3><p>Keyword research, on-page optimisation, technical checks, link building and performance tracking with Google Search Console, Google Analytics, Semrush and Ahrefs.</p></article>
 <article class="card"><img class="service-photo" src="assets/social-media.webp" alt="Social media management and client communication"><h3>Social media</h3><p>Social media management and business-chat handling, including communication with American clients through Facebook and iMessage.</p></article>
 <article class="card"><img class="service-photo" src="assets/paid-ads.webp" alt="Paid advertising campaign performance"><h3>Paid advertising</h3><p>Campaign work across Meta Ads, Google Ads, TikTok Ads and Pinterest Ads, supported by ManyChat automation and AI tools.</p></article>
-</div></section>
+<article class="card"><img class="service-photo" src="assets/email-marketing.webp" alt="Email marketing campaigns and automation"><h3>Email marketing</h3><p>Email campaign planning, audience segmentation, copywriting, automation and performance tracking to turn subscribers into enquiries.</p></article></div></section>
 
 <section id="experience"><h2>Experience</h2><div class="timeline">
 <article class="card role"><div class="date">Feb 2025 — Present</div><div><h3>SEO Expert · Net5 Academy</h3><p>Remote SEO work focused on improving search visibility and organic growth.</p></div></article>
